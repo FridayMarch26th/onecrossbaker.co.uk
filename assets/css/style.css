@@ -108,6 +108,10 @@ body {
 .allergens td { color: var(--muted); }
 
 .holding__social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
   margin: 2.25rem 0 0;
 }
 

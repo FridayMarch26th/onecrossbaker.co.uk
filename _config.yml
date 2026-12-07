@@ -10,6 +10,9 @@ baseurl: ""
 # Instagram handle only — the layout builds the profile URL.
 instagram: onecrossbaker
 
+# WhatsApp group invite link — shown as a second round button next to Instagram.
+whatsapp_group: "https://chat.whatsapp.com/GszhrOHCYvKBHjymCOdbri"
+
 # Site-wide default image. index.md can override it with its own `image:`.
 image: /assets/images/ocb_002.jpg
 
