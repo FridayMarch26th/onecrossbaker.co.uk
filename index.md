@@ -11,5 +11,3 @@ I'm a computer graphics artist and keen baker of some two decades.
 Maybe, just maybe, I'll sell a loaf or two one day. :)
 
 Join the bits below to stay in the loop.
-
-Cheers for now.
