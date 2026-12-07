@@ -6,7 +6,7 @@ image_alt: One Cross Baker
 
 My name is Nick and I live in Forest Gate, London.
 
-I'm a computer graphics artist and keen baker of some two decades.
+I'm a computer graphics artist and keen baker.
 
 Maybe, just maybe, I'll sell a loaf or two one day.
 
